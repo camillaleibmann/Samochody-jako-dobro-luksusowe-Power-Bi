@@ -51,9 +51,25 @@ Przełącznik autobus/kolej, mapy, drążenie wskroś do województwa, dymki z o
 - Liczba aut w 2024 roku nie jest porównywalna z wcześniejszymi latami. W czerwcu 2024 z ewidencji usunięto miliony nieużywanych pojazdów.
 - Różne zakresy lat. Rejestracje osób fizycznych obejmują lata 2018–2024, auta używane 2019–2024, kredyty 2015–2024, a transport 2014–2024.
 
-**Jak obejrzeć raport**
-[Zobacz raport](https://app.powerbi.com/view?r=eyJrIjoiZmY5OWI0OGUtOGI1OS00OTk5LWExNWUtNDJlNGEzNDIwNTNjIiwidCI6IjNkZmU5YWI2LTgxYmYtNDkxYy1iNjcwLTAxYzgyNGEwOWUxOSJ9&pageName=0e678403ab3d8bc45fe1)
-Strony raportu są pokazane na zrzutach powyżej, a formuły miar w pliku miary DAX.
+**Jak obejrzeć raport:**
+- [Zobacz raport](https://app.powerbi.com/view?r=eyJrIjoiZmY5OWI0OGUtOGI1OS00OTk5LWExNWUtNDJlNGEzNDIwNTNjIiwidCI6IjNkZmU5YWI2LTgxYmYtNDkxYy1iNjcwLTAxYzgyNGEwOWUxOSJ9&pageName=0e678403ab3d8bc45fe1)
+- Formuły miar w osobnym pliku miary DAX.
+- Zrzuty ekranu:
+  <img width="1504" height="842" alt="image" src="https://github.com/user-attachments/assets/3a91ddbb-46d1-4f95-8de2-b5f3a20b4dc4" />
+  <img width="1510" height="836" alt="image" src="https://github.com/user-attachments/assets/0b3d6036-c557-407f-add8-488eb0f014fd" />
+  <img width="1510" height="852" alt="image" src="https://github.com/user-attachments/assets/d5fe2d39-07df-4517-a732-d78ba206309e" />
+  <img width="1498" height="827" alt="image" src="https://github.com/user-attachments/assets/19699ae7-e6d1-4540-83f2-8ddc48506904" />
+  <img width="1503" height="849" alt="image" src="https://github.com/user-attachments/assets/b9bcbb27-d8bf-47cb-a339-20c6f316ad54" />
+  <img width="1501" height="885" alt="image" src="https://github.com/user-attachments/assets/43fb9e34-9e7a-4a63-bf25-dd4baab134aa" />
+  <img width="1681" height="751" alt="image" src="https://github.com/user-attachments/assets/7d82640b-0ba7-4b50-aacd-39fc5760698a" />
+
+
+  
+
+
+
+
+
 
 **Autorka**
 Camilla Leibmann. Projekt powstał w ramach nauki Power BI.
